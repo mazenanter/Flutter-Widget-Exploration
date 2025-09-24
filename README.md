@@ -42,8 +42,8 @@ https://drive.google.com/file/d/1_51HKIlL7ueEobnSUNmvruBoHLWt_H6R/view?usp=drive
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/flutter_widget_exploration.git
-cd flutter_widget_exploration
+https://github.com/mazenanter/Flutter-Widget-Exploration.git
+cd Flutter-Widget-Exploration
 
 # Install dependencies
 flutter pub get
